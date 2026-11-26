@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lab mode talks to the Mac lab tool over plain HTTP on the local network. Everything else the app
+     opens is https (checked in code). -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
